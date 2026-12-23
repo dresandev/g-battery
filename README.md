@@ -39,6 +39,10 @@ Para crear el instalador hace falta [Inno Setup 6](https://jrsoftware.org/isinfo
 & "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" instalador.iss
 ```
 
+## Licencia
+
+Copyright (C) 2026 Dresan. Distribuido bajo la [GPL-3.0](LICENSE).
+
 ---
 
 Proyecto independiente, sin relación con Logitech. Logitech y G733 son marcas de Logitech.
